@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: "Fira Code", monospace;
+  background-color: #0d1117;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+/* LEFT PANEL (Editor) */
+main .left {
+  flex: 1;
+  background-color: #000000;
+  position: relative;
+  border-radius: 0.7rem;
+  overflow: hidden;
+}
+
+.left .code,
+.code pre,
+.code pre code {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: #0c0c0c;
+  border-radius: 0.7rem;
+}
+
+/* Review Button */
+main .left .review {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: #c9d1ff;
+  color: #000000;
+  padding: 0.6rem 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.7rem;
+  transition: 0.2s ease;
+}
+
+main .left .review:hover {
+  background-color: #9ea7ff;
+}
+
+/* RIGHT PANEL (Review Output) */
+main .right {
+  flex: 1;
+  background-color: #161b22;
+  color: #c9d1d9;
+  padding: 1.5rem;
+  border-radius: 0.7rem;
+  overflow-y: auto;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Headings */
+.right h1,
+.right h2,
+.right h3 {
+  color: #58a6ff;
+  margin-bottom: 1rem;
+}
+
+/* Paragraph & List */
+.right p,
+.right li {
+  color: #c9d1d9;
+}
+
+/* Code blocks inside markdown */
+.right pre {
+  background-color: #0d1117;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.right code {
+  font-family: "Fira Code", monospace;
+}
