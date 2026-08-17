@@ -7,7 +7,7 @@ const groq = new Groq({
 export async function generateContent(prompt) {
   try {
     const response = await groq.chat.completions.create({
-      model: "llama-3.1-8b-instant",
+      model: "qwen/qwen3.6-27b",
       temperature: 0.2, // Lower = less hallucination
       max_tokens: 1200,
 
